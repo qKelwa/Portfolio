@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Unity Projects — Atheer Alkhalawi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">Atheer</a>
+  </header>
+  <main style="padding:10rem 9%;">
+    <h1 style=" color:#030303">Unity Projects</h1>
+    <p style="font-size:1.7rem; color:#2d2d2d; margin-bottom:2.2rem;">Below are the projects made by Unity</p>
+    <div style="max-width:1200px;margin:1.6rem auto 2rem;">
+      <img class="page-hero" src="Unity1.jpg" alt="Unity" />
+    </div>
+
+    <!-- Silen project details -->
+    <section class="project-detail unity-flex-row">
+      <div class="unity-desc">
+        <h2 style="font-size: 1.5em;">Silen (In Development)</h2>
+        <p style="font-size:1em;">
+          A 2D metroidvania exploration platformer, developed in Unity with C#. The player controls Silen — a half-angel, half-demon creature targeted by an evil wizard who seeks to extract and control his inner power. The game focuses on atmospheric level design, combat mechanics, and hidden lore revealed through environmental storytelling. Core features include nonlinear progression, boss encounters, and ability-based exploration. Created in collaboration with my brother Rayan (Art & Animation).
+        </p>
+      </div>
+       <div class="unity-media">
+        <div class="slideshow slideshow-wrap" aria-roledescription="carousel">
+          <button class="slide-btn prev" aria-label="Previous slide">❮</button>
+         <div class="slides">
+          <img class="slide-image slide-item" src="Silen1.jpg" alt="Silen gameplay">
+          <img class="slide-image slide-item" src="Silen2.jpg" alt="Silen gameplay1">
+          <img class="slide-image slide-item" src="Silen3.jpg" alt="Silen gameplay2">
+          <img class="slide-image slide-item" src="Silen4.jpg" alt="Silen gameplay3">
+          <div class="slide-video slide-item">
+            <iframe
+              src="https://www.youtube.com/embed/RG9z9BRicw8"
+              title="silen ganmeplay - clip 1"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+        <button class="slide-btn next" aria-label="Next slide">❯</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rocket project details -->
+    <section class="project-detail unity-flex-row">
+      <div class="unity-desc">
+        <h2 style="font-size: 1.5em;">Rocket</h2>
+        <p style="font-size:1em;">
+          I followed a guide and added my own creative touches while designing this game. Rocket is a smaller prototype focused on movement and level progression experimentation.
+        </p>
+      </div>
+      <div class="unity-media">
+        <div class="slideshow slideshow-wrap" aria-roledescription="carousel">
+          <button class="slide-btn prev" aria-label="Previous slide">❮</button>
+         <div class="slides">
+          <img class="slide-image slide-item" src="Rocket_boost.jpg" alt="Rocket boost">
+          <img class="slide-image slide-item" src="Rocket_level1.jpg" alt="Rocket level 1">
+         <div class="slide-video slide-item">
+         <iframe
+          src="https://www.youtube.com/embed/7hr_pf_O3Cg"
+          title="Rocket gameplay - clip 1"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+          </iframe>
+         </div>
+
+          <div class="slide-video slide-item">
+         <iframe
+          src="https://www.youtube.com/embed/8_BIh670O9w"
+           title="Rocket gameplay - clip 2"
+           frameborder="0"
+           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+           allowfullscreen>
+    </iframe>
+  </div>
+
+    <div class="slide-video slide-item">
+    <iframe
+      src="https://www.youtube.com/embed/SeZJHvPW11E"
+      title="Rocket gameplay - clip 3"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </div>
+  
+  </div>
+   <button class="slide-btn next" aria-label="Next slide">❯</button>
+   </div>
+
+    </div>
+    </section>
+
+    <p><a href="index.html" class="btn">Back to Projects</a></p>
+  </main>
+  <script>
+    // Support multiple slideshows on the page
+    (function(){
+      const carousels = document.querySelectorAll('.slideshow');
+      carousels.forEach(function(slideshow){
+        // Include both images and videos in the slideshow
+        const slides = Array.from(slideshow.querySelectorAll('.slide-image, .slide-video'));
+        if(!slides.length) return;
+        let index = 0;
+        function show(i){
+          slides.forEach((s,si)=> s.style.display = si===i ? 'block' : 'none');
+        }
+        show(index);
+        function next(){ index = (index + 1) % slides.length; show(index); }
+        function prev(){ index = (index - 1 + slides.length) % slides.length; show(index); }
+        const nextBtn = slideshow.querySelector('.slide-btn.next');
+        const prevBtn = slideshow.querySelector('.slide-btn.prev');
+        if(nextBtn) nextBtn.addEventListener('click', next);
+        if(prevBtn) prevBtn.addEventListener('click', prev);
+        // keyboard navigation scoped to document but affects currently focused carousel
+        slideshow.addEventListener('keydown', function(e){ if(e.key === 'ArrowRight') next(); if(e.key === 'ArrowLeft') prev(); });
+        // allow arrow keys globally as well
+        document.addEventListener('keydown', function(e){ if(e.key === 'ArrowRight') next(); if(e.key === 'ArrowLeft') prev(); });
+      });
+    })();
+  </script>
+</body>
+</html>

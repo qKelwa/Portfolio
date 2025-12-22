@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Unreal Projects — Atheer Alkhalawi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">Atheer</a>
+  </header>
+  <main style="padding:10rem 9%;">
+    <h1 style=" color:#030303">Unreal Engine Projects</h1>
+    <p>Below are the Unreal Engine projects.</p>
+    <div style="max-width:1200px;margin:1.6rem auto 2rem;">
+      <img class="page-hero" src="Unreal Engine.webp" alt="Unreal Engine" />
+    </div>
+
+    <!-- placeholder project list removed -->
+    <section class="project-detail unity-flex-row">
+      <div class="unity-desc">
+        <h2 style="font-size: 1.5em;">Between Doors prototype</h2>
+        <p style="font-size:1em;">
+          Between Doors is a cooperative psychological horror game inspired by the uncanny feeling of liminal spaces—familiar places made unsettling by emptiness and ambiguity. Drawing on Arab architecture, folklore, and atmosphere, the game immerses players in surreal, infinite environments where perception and sanity are always in flux.
+        </p>
+      </div>
+      <div class="unity-media" style="display: flex; flex-direction: column; gap: 2rem;">
+        <!-- Slideshow gallery: gameplay images -->
+        <div class="slideshow slideshow-wrap" aria-roledescription="carousel">
+          <button class="slide-btn prev" aria-label="Previous slide">❮</button>
+          <div class="slides">
+            <img class="slide-image slide-item" src="gameplay1.jpg" alt="Between Doors gameplay 1">
+            <img class="slide-image slide-item" src="gameplay2.jpg" alt="Between Doors gameplay 2">
+            <img class="slide-image slide-item" src="gameplay3.jpg" alt="Between Doors gameplay 3">
+            <img class="slide-image slide-item" src="gameplay4.jpg" alt="Between Doors gameplay 4">
+            <img class="slide-image slide-item" src="gameplay5.jpg" alt="Between Doors gameplay 5">
+            <img class="slide-image slide-item" src="gameplay6.jpg" alt="Between Doors gameplay 6">
+            <img class="slide-image slide-item" src="gameplay7.jpg" alt="Between Doors gameplay 7">
+            <img class="slide-image slide-item" src="gameplay8.jpg" alt="Between Doors gameplay 8">
+            <img class="slide-image slide-item" src="gameplay9.jpg" alt="Between Doors gameplay 9">
+            <img class="slide-image slide-item" src="gameplay10.jpg" alt="Between Doors gameplay 10">
+            <img class="slide-image slide-item" src="gameplay11.jpg" alt="Between Doors gameplay 11">
+            <img class="slide-image slide-item" src="gameplay12.jpg" alt="Between Doors gameplay 12">
+          </div>
+          <button class="slide-btn next" aria-label="Next slide">❯</button>
+        </div>
+        
+        <!-- Trailer video -->
+        <div class="slideshow video-wrapper" style="background:#111; border-radius:1.2rem; overflow:hidden;">
+         <iframe
+          class="slide-image"
+          src="https://www.youtube.com/embed/ius3DpWqQOc"
+          title="Between Doors Trailer"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+         </iframe>
+        </div>
+      </div>
+    </section>
+
+    <p><a href="index.html" class="btn">Back to Projects</a></p>
+  </main>
+  <script>
+    (function(){
+      const slideshow = document.querySelector('.slideshow');
+      if(!slideshow) return;
+      const slides = Array.from(slideshow.querySelectorAll('.slide-image'));
+      if(!slides.length) return;
+      let index = 0;
+      function show(i){
+        slides.forEach((s,si)=> s.style.display = si===i ? 'block' : 'none');
+      }
+      show(index);
+      function next(){ index = (index + 1) % slides.length; show(index); }
+      function prev(){ index = (index - 1 + slides.length) % slides.length; show(index); }
+      const nextBtn = slideshow.querySelector('.slide-btn.next');
+      const prevBtn = slideshow.querySelector('.slide-btn.prev');
+      if(nextBtn) nextBtn.addEventListener('click', next);
+      if(prevBtn) prevBtn.addEventListener('click', prev);
+      document.addEventListener('keydown', function(e){ if(e.key === 'ArrowRight') next(); if(e.key === 'ArrowLeft') prev(); });
+    })();
+  </script>
+</body>
+</html>

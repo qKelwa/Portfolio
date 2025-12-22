@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <title>Portfolio Website</title>
+</head>
+<body>
+    <header>
+       <a href="#home" class ="logo">Atheer</a>
+
+       <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+       </nav>
+    </header>
+
+    <section id="home" class="home">
+      <div class="home-img" >
+        <img style="width: 1000px; height: 1000px;" src="optimisticlogo.png" alt="Optimistic Studio Logo" class="logo-box"> <br>
+      </div>
+      <div class="home-content">
+        <h1>Hello, It's <span>Atheer Alkhalawi</span></h1>
+        <h3 class="typing-text"> I'm a <span></span></h3>
+        <p>Welcome to my portfolio website! I'm a game designer specializing in level design, and immersive gameplay experiences. Explore my projects built with Unreal Engine and Unity, as well as my cinematic sequences and 3D art creations.</p>
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/in/atheer-alkhalawi/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="mailto:a.f.alkhalawi@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+          <a href="https://www.tiktok.com/@.optimisticstudio?lang=en" target="_blank" rel="noopener"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://www.instagram.com/optimisticstudio/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+        <a href="#contact" class="btn">Hire me</a>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="about-card">
+        <div class="about-content">
+          <h2 class="about-headline">About <span class="about-highlight">Me</span></h2>
+          <h3 class="about-subheadline">Game Designer & Level Design Enthusiast</h3>
+          <p style="font-size: 1em;">
+            I'm a <span class="about-highlight">Game Designer</span> passionate about building immersive worlds and meaningful player experiences.<br>
+            My journey began with <span class="about-highlight">Unity</span> and self-study, learning <span class="about-highlight">C#</span> and prototyping gameplay systems.
+          </p>
+          <div class="about-divider"></div>
+          <p style="font-size: 1em;">
+            I deepened my craft through the <span class="about-highlight">SDA Game Development/CG Spectrum</span> program, focusing on <span class="about-highlight">Unreal Engine</span>, <span class="about-highlight">Level Design</span>, and 3D world building.<br>
+            Tools: <span class="about-highlight">Maya</span> (3D assets), <span class="about-highlight">Gaea</span> (landscape/terrain).
+          </p>
+          <div class="about-divider"></div>
+          <p style="font-size: 1em;">
+            I love <span class="about-highlight">atmospheric environments</span> and games that tell stories through space, lighting, and movement.<br>
+            I’m always refining my skills to create <span class="about-highlight">unique, immersive gameplay</span> that leaves a lasting impression.
+          </p>
+        </div>
+        <div class="about-visual">
+          <!-- Replace with your own image, illustration, or SVG for a personal touch -->
+          <div class="about-graphic" style="position:relative; width:200px; height:200px; display:flex; align-items:center; justify-content:center;">
+            <span style="position:absolute; left:0; top:0; width:200px; height:200px; border-radius:50%; border:4px solid #0b5f8a; background:#eaf6fb;"></span>
+            <img src="controller.png" alt="Game Controller" style="position:relative; width:100px; height:60px; z-index:9;" />
+          </div>
+          <div class="about-visual-caption" style="font-size:1.5em;">Level Design • Unreal Engine • Creativity</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <h2>Projects</h2>
+
+      <div class="projects-grid category-grid">
+        <a class="project-card category-card" href="unreal.html">
+          <div class="card-thumb">
+            <img class="thumb-img" src="Unreal Engine.webp" alt="Unreal Engine" />
+          </div>
+          <h3>Unreal Engine</h3>
+          <p style=" font-size: 2em;">Levels, environments and gameplay prototypes built in Unreal Engine.</p>
+        </a>
+
+        <a class="project-card category-card" href="unity.html">
+          <div class="card-thumb">
+            <img class="thumb-img" src="Unity1.jpg" alt="Unity" />
+          </div>
+          <h3>Unity</h3>
+          <p style=" font-size: 2em;">Prototype gameplay systems and interactive demos made with Unity.</p>
+        </a>
+
+        <a class="project-card category-card" href="cinematic.html">
+          <div class="card-thumb">
+            <img class="thumb-img" src="Cinematic.jpeg" alt="Cinematic" />
+          </div>
+          <h3>Cinematic</h3>
+          <p style=" font-size: 2em;">Rendered sequences, camera work and storytelling reels.</p>
+        </a>
+
+        <a class="project-card category-card" href="art3d.html">
+          <div class="card-thumb">
+            <img class="thumb-img" src="Maya2.jpg" alt="3D Art / Maya" />
+          </div>
+          <h3>3D Art</h3>
+          <p style=" font-size: 2em;">Models, assets and textured environments for games and cinematics.</p>
+        </a>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2 style="margin-top:-1.5em; font-size: 5em;">Contact</h2>
+      <div class="contact-intro">
+        <p style="font-size:3em; font-weight:600; margin-bottom:0.2em;">Want to collaborate?</p>
+        <p style="font-size:1.5em;">Fill the form below and I'll get back to you as soon as I can.</p>
+      </div>
+      <form id="contactForm" class="contact-form">
+        <div class="form-row">
+          <input type="text" name="name" placeholder="Your full name" required>
+          <input type="email" name="email" placeholder="Your email" required>
+        </div>
+
+        <div class="form-row">
+          <input type="tel" name="phone" placeholder="Phone (optional)">
+          <select name="projectType">
+            <option value="">Project type (choose)</option>
+            <option>Unreal Engine Project</option>
+            <option>Unity Project</option>
+            <option>Cinematic Project</option>
+            <option>3D Art Project</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <textarea name="message" placeholder="Describe what you want / project details" rows="6" required></textarea>
+
+        <div style="margin-top:1.2rem; text-align:center;">
+          <button type="submit" class="btn">Send request</button>
+        </div>
+      </form>
+    </section>
+
+    <footer>
+      <div class="creative-footer">
+        <div class="footer-message">Built with <span style="color:#e25555;">&#10084;&#65039;</span> for games, worlds, and player experience.</div>
+        <div class="footer-contact">Contact: <a href="tel:+966557647568" style="color:#0b5f8a;text-decoration:none;">+966557647568</a></div>
+        <div class="footer-copyright">© 2025 Atheer. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <script>
+      // set current year
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // contact form: open user's email client with prefilled message
+      (function(){
+        const form = document.getElementById('contactForm');
+        if (!form) return;
+        form.addEventListener('submit', function(e){
+          e.preventDefault();
+          const data = new FormData(form);
+          const name = data.get('name') || '';
+          const email = data.get('email') || '';
+          const phone = data.get('phone') || '';
+          const projectType = data.get('projectType') || 'General';
+          const message = data.get('message') || '';
+          const subject = encodeURIComponent('Collab request: ' + projectType);
+          const body = encodeURIComponent(
+            'Name: ' + name + '\n' +
+            'Email: ' + email + '\n' +
+            'Phone: ' + phone + '\n' +
+            'Project type: ' + projectType + '\n\n' +
+            'Message:\n' + message
+          );
+          // open mail client
+          window.location.href = 'mailto:a.f.alkhalawi@gmail.com?subject=' + subject + '&body=' + body;
+        });
+      })();
+
+      // Dynamic nav highlight on scroll
+      const navLinks = document.querySelectorAll('nav a');
+      const sections = Array.from(document.querySelectorAll('section[id]'));
+      function onScroll() {
+        let scrollPos = window.scrollY + 120; // offset for header
+        let current = sections[0].id;
+        for (const section of sections) {
+          if (section.offsetTop <= scrollPos) {
+            current = section.id;
+          }
+        }
+        navLinks.forEach(link => {
+          link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+        });
+      }
+      document.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('DOMContentLoaded', onScroll);
+    </script>
+</body>
+</html>

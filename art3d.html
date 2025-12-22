@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>3D Art Projects — Atheer Alkhalawi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">Atheer</a>
+  </header>
+  <main class="art3d-main" style="padding:10rem 9%;">
+    <h1 style=" color:#030303">3D Art Projects</h1>
+    <p>Models, assets and environment art.</p>
+    <div style="max-width:1200px;margin:0 auto 2rem;">
+      <img class="page-hero" src="Maya2.jpg" alt="3D Art - Maya" />
+    </div>
+
+    <section class="project-detail art3d-flex-row">
+      <div class="art3d-desc">
+        <h2 style="font-size:1.5em;">Maya 3D</h2>
+        <p style="font-size:1em;">I'm new to Maya but familiar with 3D modeling, UV mapping, and the interface. Here are some examples of my work:</p>
+      </div>
+      <div class="art3d-media">
+        <div class="slideshow maya-slideshow">
+          <div class="slides">
+            <img class="slide-image" src="Maya_Basics.jpg" alt="Maya Work 2" />
+            <img class="slide-image" src="Maya_Hand gesture.jpg" alt="Maya Work 3" />
+            <img class="slide-image" src="Maya_Turbine picture.jpg" alt="Maya Work 4" />
+          </div>
+          <button class="slide-btn prev">&#10094;</button>
+          <button class="slide-btn next">&#10095;</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-detail art3d-flex-row">
+      <div class="art3d-desc">
+        <h2 style="font-size:1.5em;">Gaea</h2>
+        <p style="font-size:1em;">I've used Gaea and I know the interface and how to create nodes. Here is a showcase of my work:</p>
+      </div>
+      <div class="art3d-media">
+        <div class="slideshow gaea-slideshow">
+          <div class="slides">
+            <img class="slide-image" src="gaea1.jpg" alt="Gaea Work 1" />
+            <img class="slide-image" src="gaea3.jpg" alt="Gaea Work 3" />
+            <img class="slide-image" src="gaea4.jpg" alt="Gaea Work 4" />
+          </div>
+          <button class="slide-btn prev">&#10094;</button>
+          <button class="slide-btn next">&#10095;</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-detail art3d-flex-row">
+      <div class="art3d-desc">
+        <h2 style="font-size:1.5em;">Unreal Engine</h2>
+        <p style="font-size:1em;">Also familiar with modeling inside Unreal Engine and related tools. Here are some examples of my work:</p>
+      </div>
+      <div class="art3d-media">
+        <div class="slideshow unreal-slideshow">
+          <div class="slides">
+            <img class="slide-image" src="Unreal engine_model.jpg" alt="Unreal Model 1" />
+            <img class="slide-image" src="Unreal Engine model2.png" alt="Unreal Model 2" />
+          </div>
+          <button class="slide-btn prev">&#10094;</button>
+          <button class="slide-btn next">&#10095;</button>
+        </div>
+      </div>
+    </section>
+
+    <p><a href="index.html" class="btn">Back to Projects</a></p>
+
+    <script>
+    // Generalized slideshow logic for all .slideshow blocks
+    document.querySelectorAll('.slideshow').forEach(function(slideshow) {
+      const slides = slideshow.querySelectorAll('.slide-image');
+      const prevBtn = slideshow.querySelector('.slide-btn.prev');
+      const nextBtn = slideshow.querySelector('.slide-btn.next');
+      let current = 0;
+      function showSlide(idx) {
+        slides.forEach((img, i) => {
+          img.style.display = (i === idx) ? 'block' : 'none';
+        });
+      }
+      prevBtn.addEventListener('click', function() {
+        current = (current - 1 + slides.length) % slides.length;
+        showSlide(current);
+      });
+      nextBtn.addEventListener('click', function() {
+        current = (current + 1) % slides.length;
+        showSlide(current);
+      });
+      // Optional: keyboard navigation for accessibility
+      slideshow.addEventListener('keydown', function(e) {
+        if (e.key === 'ArrowLeft') prevBtn.click();
+        if (e.key === 'ArrowRight') nextBtn.click();
+      });
+      // Make slideshow focusable for keyboard
+      slideshow.tabIndex = 0;
+    });
+    </script>
+  </main>
+</body>
+</html>
